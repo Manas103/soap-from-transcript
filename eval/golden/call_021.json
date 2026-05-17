@@ -1,0 +1,93 @@
+{
+  "phrases": {
+    "subjective": [
+      "I haven't picked up my refill yet.",
+      "It gives me an upset stomach if I take it without food.",
+      "I'm up about 6 pounds since last month"
+    ],
+    "objective": [
+      "apixaban",
+      "5 mg twice daily",
+      "The lab result we have on file shows your A1C at 7"
+    ],
+    "assessment": [
+      "I see you haven't done your annual diabetic eye exam yet this year."
+    ],
+    "plan": [
+      "I'll send a note to your prescriber about reducing the dose."
+    ]
+  },
+  "note": {
+    "subjective": [
+      {
+        "text": "patient reports i haven't picked up my refill yet",
+        "kind": "adherence",
+        "source_span": {
+          "start": 219,
+          "end": 253,
+          "quote": "I haven't picked up my refill yet."
+        }
+      },
+      {
+        "text": "patient reports it gives me an upset stomach if i take it without food",
+        "kind": "side_effect",
+        "source_span": {
+          "start": 264,
+          "end": 319,
+          "quote": "It gives me an upset stomach if I take it without food."
+        }
+      },
+      {
+        "text": "patient self-reports weight I'm up about 6 pounds since last month",
+        "kind": "symptom",
+        "source_span": {
+          "start": 336,
+          "end": 374,
+          "quote": "I'm up about 6 pounds since last month"
+        }
+      }
+    ],
+    "objective": [
+      {
+        "text": "prescribed apixaban 5 mg twice daily",
+        "kind": "medication",
+        "source_span": {
+          "start": 161,
+          "end": 207,
+          "quote": "apixaban -- you're prescribed 5 mg twice daily"
+        }
+      },
+      {
+        "text": "The lab result we have on file shows your A1C at 7",
+        "kind": "lab_value",
+        "source_span": {
+          "start": 419,
+          "end": 488,
+          "quote": "The lab result we have on file shows your A1C at 7.8 from last month."
+        }
+      }
+    ],
+    "assessment": [
+      {
+        "text": "care gap: i see you haven't done your annual diabetic eye exam yet this year.",
+        "kind": "risk",
+        "source_span": {
+          "start": 507,
+          "end": 574,
+          "quote": "I see you haven't done your annual diabetic eye exam yet this year."
+        }
+      }
+    ],
+    "plan": [
+      {
+        "text": "I'll send a note to your prescriber about reducing the dose.",
+        "kind": "recommendation",
+        "source_span": {
+          "start": 615,
+          "end": 675,
+          "quote": "I'll send a note to your prescriber about reducing the dose."
+        }
+      }
+    ]
+  }
+}

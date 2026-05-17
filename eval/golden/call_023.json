@@ -1,0 +1,93 @@
+{
+  "phrases": {
+    "subjective": [
+      "I take it most days but I forget on the weekends.",
+      "It gives me an upset stomach if I take it without food.",
+      "I'm up about 6 pounds since last month"
+    ],
+    "objective": [
+      "amlodipine",
+      "5 mg once daily",
+      "Your most recent recorded LDL was 142, that's from the lab in March"
+    ],
+    "assessment": [
+      "I see you haven't done your annual diabetic eye exam yet this year."
+    ],
+    "plan": [
+      "I'll fax a prior-auth request to your insurance today."
+    ]
+  },
+  "note": {
+    "subjective": [
+      {
+        "text": "patient reports i take it most days but i forget on the weekends",
+        "kind": "adherence",
+        "source_span": {
+          "start": 220,
+          "end": 269,
+          "quote": "I take it most days but I forget on the weekends."
+        }
+      },
+      {
+        "text": "patient reports it gives me an upset stomach if i take it without food",
+        "kind": "side_effect",
+        "source_span": {
+          "start": 280,
+          "end": 335,
+          "quote": "It gives me an upset stomach if I take it without food."
+        }
+      },
+      {
+        "text": "patient self-reports weight I'm up about 6 pounds since last month",
+        "kind": "symptom",
+        "source_span": {
+          "start": 352,
+          "end": 390,
+          "quote": "I'm up about 6 pounds since last month"
+        }
+      }
+    ],
+    "objective": [
+      {
+        "text": "prescribed amlodipine 5 mg once daily",
+        "kind": "medication",
+        "source_span": {
+          "start": 161,
+          "end": 208,
+          "quote": "amlodipine -- you're prescribed 5 mg once daily"
+        }
+      },
+      {
+        "text": "Your most recent recorded LDL was 142, that's from the lab in March",
+        "kind": "lab_value",
+        "source_span": {
+          "start": 435,
+          "end": 503,
+          "quote": "Your most recent recorded LDL was 142, that's from the lab in March."
+        }
+      }
+    ],
+    "assessment": [
+      {
+        "text": "care gap: i see you haven't done your annual diabetic eye exam yet this year.",
+        "kind": "risk",
+        "source_span": {
+          "start": 522,
+          "end": 589,
+          "quote": "I see you haven't done your annual diabetic eye exam yet this year."
+        }
+      }
+    ],
+    "plan": [
+      {
+        "text": "I'll fax a prior-auth request to your insurance today.",
+        "kind": "recommendation",
+        "source_span": {
+          "start": 630,
+          "end": 684,
+          "quote": "I'll fax a prior-auth request to your insurance today."
+        }
+      }
+    ]
+  }
+}

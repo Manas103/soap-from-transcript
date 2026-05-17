@@ -1,0 +1,93 @@
+{
+  "phrases": {
+    "subjective": [
+      "I take it most days but I forget on the weekends.",
+      "I've been getting some dizziness in the mornings.",
+      "my fasting sugar was 178 yesterday"
+    ],
+    "objective": [
+      "sertraline",
+      "50 mg once daily",
+      "Our last in-clinic reading on you was 138 over 86, measured two weeks ago"
+    ],
+    "assessment": [
+      "We should get you in for a kidney function panel before the next refill."
+    ],
+    "plan": [
+      "I'm going to set you up for a follow-up call in two weeks."
+    ]
+  },
+  "note": {
+    "subjective": [
+      {
+        "text": "patient reports i take it most days but i forget on the weekends",
+        "kind": "adherence",
+        "source_span": {
+          "start": 224,
+          "end": 273,
+          "quote": "I take it most days but I forget on the weekends."
+        }
+      },
+      {
+        "text": "patient reports i've been getting some dizziness in the mornings",
+        "kind": "side_effect",
+        "source_span": {
+          "start": 285,
+          "end": 334,
+          "quote": "I've been getting some dizziness in the mornings."
+        }
+      },
+      {
+        "text": "patient self-reports blood sugar my fasting sugar was 178 yesterday",
+        "kind": "symptom",
+        "source_span": {
+          "start": 352,
+          "end": 386,
+          "quote": "my fasting sugar was 178 yesterday"
+        }
+      }
+    ],
+    "objective": [
+      {
+        "text": "prescribed sertraline 50 mg once daily",
+        "kind": "medication",
+        "source_span": {
+          "start": 163,
+          "end": 211,
+          "quote": "sertraline -- you're prescribed 50 mg once daily"
+        }
+      },
+      {
+        "text": "Our last in-clinic reading on you was 138 over 86, measured two weeks ago",
+        "kind": "lab_value",
+        "source_span": {
+          "start": 431,
+          "end": 505,
+          "quote": "Our last in-clinic reading on you was 138 over 86, measured two weeks ago."
+        }
+      }
+    ],
+    "assessment": [
+      {
+        "text": "care gap: we should get you in for a kidney function panel before the next refill.",
+        "kind": "risk",
+        "source_span": {
+          "start": 524,
+          "end": 596,
+          "quote": "We should get you in for a kidney function panel before the next refill."
+        }
+      }
+    ],
+    "plan": [
+      {
+        "text": "I'm going to set you up for a follow-up call in two weeks.",
+        "kind": "recommendation",
+        "source_span": {
+          "start": 637,
+          "end": 695,
+          "quote": "I'm going to set you up for a follow-up call in two weeks."
+        }
+      }
+    ]
+  }
+}

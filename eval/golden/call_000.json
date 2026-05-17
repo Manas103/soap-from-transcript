@@ -1,0 +1,103 @@
+{
+  "phrases": {
+    "subjective": [
+      "I missed my dose twice last week.",
+      "I've been getting some dizziness in the mornings.",
+      "my home reading was 152 over 94 this morning"
+    ],
+    "objective": [
+      "apixaban",
+      "5 mg twice daily",
+      "The lab result we have on file shows your A1C at 7"
+    ],
+    "assessment": [
+      "I see you haven't done your annual diabetic eye exam yet this year."
+    ],
+    "plan": [
+      "Please bring your home BP cuff readings to the next appointment.",
+      "If the chest tightness comes back, call 911 -- don't wait."
+    ]
+  },
+  "note": {
+    "subjective": [
+      {
+        "text": "patient reports i missed my dose twice last week",
+        "kind": "adherence",
+        "source_span": {
+          "start": 231,
+          "end": 264,
+          "quote": "I missed my dose twice last week."
+        }
+      },
+      {
+        "text": "patient reports i've been getting some dizziness in the mornings",
+        "kind": "side_effect",
+        "source_span": {
+          "start": 279,
+          "end": 328,
+          "quote": "I've been getting some dizziness in the mornings."
+        }
+      },
+      {
+        "text": "patient self-reports blood pressure my home reading was 152 over 94 this morning",
+        "kind": "symptom",
+        "source_span": {
+          "start": 349,
+          "end": 393,
+          "quote": "my home reading was 152 over 94 this morning"
+        }
+      }
+    ],
+    "objective": [
+      {
+        "text": "prescribed apixaban 5 mg twice daily",
+        "kind": "medication",
+        "source_span": {
+          "start": 169,
+          "end": 215,
+          "quote": "apixaban -- you're prescribed 5 mg twice daily"
+        }
+      },
+      {
+        "text": "The lab result we have on file shows your A1C at 7",
+        "kind": "lab_value",
+        "source_span": {
+          "start": 438,
+          "end": 507,
+          "quote": "The lab result we have on file shows your A1C at 7.8 from last month."
+        }
+      }
+    ],
+    "assessment": [
+      {
+        "text": "care gap: i see you haven't done your annual diabetic eye exam yet this year.",
+        "kind": "risk",
+        "source_span": {
+          "start": 526,
+          "end": 593,
+          "quote": "I see you haven't done your annual diabetic eye exam yet this year."
+        }
+      }
+    ],
+    "plan": [
+      {
+        "text": "Please bring your home BP cuff readings to the next appointment.",
+        "kind": "recommendation",
+        "source_span": {
+          "start": 634,
+          "end": 698,
+          "quote": "Please bring your home BP cuff readings to the next appointment."
+        }
+      },
+      {
+        "text": "escalation guidance: If the chest tightness comes back, call 911 -- don't wait.",
+        "kind": "escalation",
+        "source_span": {
+          "start": 735,
+          "end": 793,
+          "quote": "If the chest tightness comes back, call 911 -- don't wait."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "phrases": {
+    "subjective": [
+      "I take it most days but I forget on the weekends.",
+      "I feel really tired the day after I take it.",
+      "I'm up about 6 pounds since last month"
+    ],
+    "objective": [
+      "warfarin",
+      "5 mg once daily",
+      "Your most recent recorded LDL was 142, that's from the lab in March"
+    ],
+    "assessment": [
+      "Based on your history I'd like to recommend the pneumococcal vaccine."
+    ],
+    "plan": [
+      "I'll send a note to your prescriber about reducing the dose."
+    ]
+  },
+  "note": {
+    "subjective": [
+      {
+        "text": "patient reports i take it most days but i forget on the weekends",
+        "kind": "adherence",
+        "source_span": {
+          "start": 224,
+          "end": 273,
+          "quote": "I take it most days but I forget on the weekends."
+        }
+      },
+      {
+        "text": "patient reports i feel really tired the day after i take it",
+        "kind": "side_effect",
+        "source_span": {
+          "start": 285,
+          "end": 329,
+          "quote": "I feel really tired the day after I take it."
+        }
+      },
+      {
+        "text": "patient self-reports weight I'm up about 6 pounds since last month",
+        "kind": "symptom",
+        "source_span": {
+          "start": 347,
+          "end": 385,
+          "quote": "I'm up about 6 pounds since last month"
+        }
+      }
+    ],
+    "objective": [
+      {
+        "text": "prescribed warfarin 5 mg once daily",
+        "kind": "medication",
+        "source_span": {
+          "start": 166,
+          "end": 211,
+          "quote": "warfarin -- you're prescribed 5 mg once daily"
+        }
+      },
+      {
+        "text": "Your most recent recorded LDL was 142, that's from the lab in March",
+        "kind": "lab_value",
+        "source_span": {
+          "start": 431,
+          "end": 499,
+          "quote": "Your most recent recorded LDL was 142, that's from the lab in March."
+        }
+      }
+    ],
+    "assessment": [
+      {
+        "text": "care gap: based on your history i'd like to recommend the pneumococcal vaccine.",
+        "kind": "risk",
+        "source_span": {
+          "start": 519,
+          "end": 588,
+          "quote": "Based on your history I'd like to recommend the pneumococcal vaccine."
+        }
+      }
+    ],
+    "plan": [
+      {
+        "text": "I'll send a note to your prescriber about reducing the dose.",
+        "kind": "recommendation",
+        "source_span": {
+          "start": 630,
+          "end": 690,
+          "quote": "I'll send a note to your prescriber about reducing the dose."
+        }
+      }
+    ]
+  }
+}

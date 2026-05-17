@@ -1,0 +1,93 @@
+{
+  "phrases": {
+    "subjective": [
+      "I take it most days but I forget on the weekends.",
+      "I feel really tired the day after I take it.",
+      "I'm up about 6 pounds since last month"
+    ],
+    "objective": [
+      "insulin glargine",
+      "20 units at bedtime",
+      "The lab result we have on file shows your A1C at 7"
+    ],
+    "assessment": [
+      "Based on your history I'd like to recommend the pneumococcal vaccine."
+    ],
+    "plan": [
+      "I'm going to set you up for a follow-up call in two weeks."
+    ]
+  },
+  "note": {
+    "subjective": [
+      {
+        "text": "patient reports i take it most days but i forget on the weekends",
+        "kind": "adherence",
+        "source_span": {
+          "start": 224,
+          "end": 273,
+          "quote": "I take it most days but I forget on the weekends."
+        }
+      },
+      {
+        "text": "patient reports i feel really tired the day after i take it",
+        "kind": "side_effect",
+        "source_span": {
+          "start": 284,
+          "end": 328,
+          "quote": "I feel really tired the day after I take it."
+        }
+      },
+      {
+        "text": "patient self-reports weight I'm up about 6 pounds since last month",
+        "kind": "symptom",
+        "source_span": {
+          "start": 345,
+          "end": 383,
+          "quote": "I'm up about 6 pounds since last month"
+        }
+      }
+    ],
+    "objective": [
+      {
+        "text": "prescribed insulin glargine 20 units at bedtime",
+        "kind": "medication",
+        "source_span": {
+          "start": 155,
+          "end": 212,
+          "quote": "insulin glargine -- you're prescribed 20 units at bedtime"
+        }
+      },
+      {
+        "text": "The lab result we have on file shows your A1C at 7",
+        "kind": "lab_value",
+        "source_span": {
+          "start": 426,
+          "end": 495,
+          "quote": "The lab result we have on file shows your A1C at 7.8 from last month."
+        }
+      }
+    ],
+    "assessment": [
+      {
+        "text": "care gap: based on your history i'd like to recommend the pneumococcal vaccine.",
+        "kind": "risk",
+        "source_span": {
+          "start": 512,
+          "end": 581,
+          "quote": "Based on your history I'd like to recommend the pneumococcal vaccine."
+        }
+      }
+    ],
+    "plan": [
+      {
+        "text": "I'm going to set you up for a follow-up call in two weeks.",
+        "kind": "recommendation",
+        "source_span": {
+          "start": 620,
+          "end": 678,
+          "quote": "I'm going to set you up for a follow-up call in two weeks."
+        }
+      }
+    ]
+  }
+}

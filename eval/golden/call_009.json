@@ -1,0 +1,103 @@
+{
+  "phrases": {
+    "subjective": [
+      "I missed my dose twice last week.",
+      "I've had a dry cough that won't go away.",
+      "I'm up about 6 pounds since last month"
+    ],
+    "objective": [
+      "lisinopril",
+      "10 mg once daily",
+      "The lab result we have on file shows your A1C at 7"
+    ],
+    "assessment": [
+      "Based on your history I'd like to recommend the pneumococcal vaccine."
+    ],
+    "plan": [
+      "I'm going to set you up for a follow-up call in two weeks.",
+      "If you see any blood when you cough, please go to the ER right away."
+    ]
+  },
+  "note": {
+    "subjective": [
+      {
+        "text": "patient reports i missed my dose twice last week",
+        "kind": "adherence",
+        "source_span": {
+          "start": 224,
+          "end": 257,
+          "quote": "I missed my dose twice last week."
+        }
+      },
+      {
+        "text": "patient reports i've had a dry cough that won't go away",
+        "kind": "side_effect",
+        "source_span": {
+          "start": 269,
+          "end": 309,
+          "quote": "I've had a dry cough that won't go away."
+        }
+      },
+      {
+        "text": "patient self-reports weight I'm up about 6 pounds since last month",
+        "kind": "symptom",
+        "source_span": {
+          "start": 327,
+          "end": 365,
+          "quote": "I'm up about 6 pounds since last month"
+        }
+      }
+    ],
+    "objective": [
+      {
+        "text": "prescribed lisinopril 10 mg once daily",
+        "kind": "medication",
+        "source_span": {
+          "start": 163,
+          "end": 211,
+          "quote": "lisinopril -- you're prescribed 10 mg once daily"
+        }
+      },
+      {
+        "text": "The lab result we have on file shows your A1C at 7",
+        "kind": "lab_value",
+        "source_span": {
+          "start": 410,
+          "end": 479,
+          "quote": "The lab result we have on file shows your A1C at 7.8 from last month."
+        }
+      }
+    ],
+    "assessment": [
+      {
+        "text": "care gap: based on your history i'd like to recommend the pneumococcal vaccine.",
+        "kind": "risk",
+        "source_span": {
+          "start": 498,
+          "end": 567,
+          "quote": "Based on your history I'd like to recommend the pneumococcal vaccine."
+        }
+      }
+    ],
+    "plan": [
+      {
+        "text": "I'm going to set you up for a follow-up call in two weeks.",
+        "kind": "recommendation",
+        "source_span": {
+          "start": 608,
+          "end": 666,
+          "quote": "I'm going to set you up for a follow-up call in two weeks."
+        }
+      },
+      {
+        "text": "escalation guidance: If you see any blood when you cough, please go to the ER right away.",
+        "kind": "escalation",
+        "source_span": {
+          "start": 703,
+          "end": 771,
+          "quote": "If you see any blood when you cough, please go to the ER right away."
+        }
+      }
+    ]
+  }
+}

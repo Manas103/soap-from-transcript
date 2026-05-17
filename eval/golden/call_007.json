@@ -1,0 +1,103 @@
+{
+  "phrases": {
+    "subjective": [
+      "I stopped taking it because I felt better.",
+      "It gives me an upset stomach if I take it without food.",
+      "my watch said my pulse was 102 last night"
+    ],
+    "objective": [
+      "albuterol inhaler",
+      "two puffs every 4 hours as needed",
+      "Our last in-clinic reading on you was 138 over 86, measured two weeks ago"
+    ],
+    "assessment": [
+      "Based on your history I'd like to recommend the pneumococcal vaccine."
+    ],
+    "plan": [
+      "I'll fax a prior-auth request to your insurance today.",
+      "If the chest tightness comes back, call 911 -- don't wait."
+    ]
+  },
+  "note": {
+    "subjective": [
+      {
+        "text": "patient reports i stopped taking it because i felt better",
+        "kind": "adherence",
+        "source_span": {
+          "start": 248,
+          "end": 290,
+          "quote": "I stopped taking it because I felt better."
+        }
+      },
+      {
+        "text": "patient reports it gives me an upset stomach if i take it without food",
+        "kind": "side_effect",
+        "source_span": {
+          "start": 304,
+          "end": 359,
+          "quote": "It gives me an upset stomach if I take it without food."
+        }
+      },
+      {
+        "text": "patient self-reports heart rate my watch said my pulse was 102 last night",
+        "kind": "symptom",
+        "source_span": {
+          "start": 379,
+          "end": 420,
+          "quote": "my watch said my pulse was 102 last night"
+        }
+      }
+    ],
+    "objective": [
+      {
+        "text": "prescribed albuterol inhaler two puffs every 4 hours as needed",
+        "kind": "medication",
+        "source_span": {
+          "start": 161,
+          "end": 233,
+          "quote": "albuterol inhaler -- you're prescribed two puffs every 4 hours as needed"
+        }
+      },
+      {
+        "text": "Our last in-clinic reading on you was 138 over 86, measured two weeks ago",
+        "kind": "lab_value",
+        "source_span": {
+          "start": 463,
+          "end": 537,
+          "quote": "Our last in-clinic reading on you was 138 over 86, measured two weeks ago."
+        }
+      }
+    ],
+    "assessment": [
+      {
+        "text": "care gap: based on your history i'd like to recommend the pneumococcal vaccine.",
+        "kind": "risk",
+        "source_span": {
+          "start": 554,
+          "end": 623,
+          "quote": "Based on your history I'd like to recommend the pneumococcal vaccine."
+        }
+      }
+    ],
+    "plan": [
+      {
+        "text": "I'll fax a prior-auth request to your insurance today.",
+        "kind": "recommendation",
+        "source_span": {
+          "start": 662,
+          "end": 716,
+          "quote": "I'll fax a prior-auth request to your insurance today."
+        }
+      },
+      {
+        "text": "escalation guidance: If the chest tightness comes back, call 911 -- don't wait.",
+        "kind": "escalation",
+        "source_span": {
+          "start": 751,
+          "end": 809,
+          "quote": "If the chest tightness comes back, call 911 -- don't wait."
+        }
+      }
+    ]
+  }
+}

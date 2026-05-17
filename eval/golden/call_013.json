@@ -1,0 +1,93 @@
+{
+  "phrases": {
+    "subjective": [
+      "I haven't picked up my refill yet.",
+      "I've had a dry cough that won't go away.",
+      "my watch said my pulse was 102 last night"
+    ],
+    "objective": [
+      "insulin glargine",
+      "20 units at bedtime",
+      "Our last in-clinic reading on you was 138 over 86, measured two weeks ago"
+    ],
+    "assessment": [
+      "Your prescriber wants to schedule a follow-up A1C in eight weeks."
+    ],
+    "plan": [
+      "I'll fax a prior-auth request to your insurance today."
+    ]
+  },
+  "note": {
+    "subjective": [
+      {
+        "text": "patient reports i haven't picked up my refill yet",
+        "kind": "adherence",
+        "source_span": {
+          "start": 239,
+          "end": 273,
+          "quote": "I haven't picked up my refill yet."
+        }
+      },
+      {
+        "text": "patient reports i've had a dry cough that won't go away",
+        "kind": "side_effect",
+        "source_span": {
+          "start": 287,
+          "end": 327,
+          "quote": "I've had a dry cough that won't go away."
+        }
+      },
+      {
+        "text": "patient self-reports heart rate my watch said my pulse was 102 last night",
+        "kind": "symptom",
+        "source_span": {
+          "start": 347,
+          "end": 388,
+          "quote": "my watch said my pulse was 102 last night"
+        }
+      }
+    ],
+    "objective": [
+      {
+        "text": "prescribed insulin glargine 20 units at bedtime",
+        "kind": "medication",
+        "source_span": {
+          "start": 167,
+          "end": 224,
+          "quote": "insulin glargine -- you're prescribed 20 units at bedtime"
+        }
+      },
+      {
+        "text": "Our last in-clinic reading on you was 138 over 86, measured two weeks ago",
+        "kind": "lab_value",
+        "source_span": {
+          "start": 433,
+          "end": 507,
+          "quote": "Our last in-clinic reading on you was 138 over 86, measured two weeks ago."
+        }
+      }
+    ],
+    "assessment": [
+      {
+        "text": "care gap: your prescriber wants to schedule a follow-up a1c in eight weeks.",
+        "kind": "risk",
+        "source_span": {
+          "start": 526,
+          "end": 591,
+          "quote": "Your prescriber wants to schedule a follow-up A1C in eight weeks."
+        }
+      }
+    ],
+    "plan": [
+      {
+        "text": "I'll fax a prior-auth request to your insurance today.",
+        "kind": "recommendation",
+        "source_span": {
+          "start": 632,
+          "end": 686,
+          "quote": "I'll fax a prior-auth request to your insurance today."
+        }
+      }
+    ]
+  }
+}

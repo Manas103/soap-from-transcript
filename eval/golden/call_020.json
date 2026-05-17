@@ -1,0 +1,93 @@
+{
+  "phrases": {
+    "subjective": [
+      "I take it most days but I forget on the weekends.",
+      "It gives me an upset stomach if I take it without food.",
+      "my watch said my pulse was 102 last night"
+    ],
+    "objective": [
+      "atorvastatin",
+      "40 mg at bedtime",
+      "Your most recent recorded LDL was 142, that's from the lab in March"
+    ],
+    "assessment": [
+      "Your prescriber wants to schedule a follow-up A1C in eight weeks."
+    ],
+    "plan": [
+      "Please bring your home BP cuff readings to the next appointment."
+    ]
+  },
+  "note": {
+    "subjective": [
+      {
+        "text": "patient reports i take it most days but i forget on the weekends",
+        "kind": "adherence",
+        "source_span": {
+          "start": 229,
+          "end": 278,
+          "quote": "I take it most days but I forget on the weekends."
+        }
+      },
+      {
+        "text": "patient reports it gives me an upset stomach if i take it without food",
+        "kind": "side_effect",
+        "source_span": {
+          "start": 290,
+          "end": 345,
+          "quote": "It gives me an upset stomach if I take it without food."
+        }
+      },
+      {
+        "text": "patient self-reports heart rate my watch said my pulse was 102 last night",
+        "kind": "symptom",
+        "source_span": {
+          "start": 363,
+          "end": 404,
+          "quote": "my watch said my pulse was 102 last night"
+        }
+      }
+    ],
+    "objective": [
+      {
+        "text": "prescribed atorvastatin 40 mg at bedtime",
+        "kind": "medication",
+        "source_span": {
+          "start": 166,
+          "end": 216,
+          "quote": "atorvastatin -- you're prescribed 40 mg at bedtime"
+        }
+      },
+      {
+        "text": "Your most recent recorded LDL was 142, that's from the lab in March",
+        "kind": "lab_value",
+        "source_span": {
+          "start": 450,
+          "end": 518,
+          "quote": "Your most recent recorded LDL was 142, that's from the lab in March."
+        }
+      }
+    ],
+    "assessment": [
+      {
+        "text": "care gap: your prescriber wants to schedule a follow-up a1c in eight weeks.",
+        "kind": "risk",
+        "source_span": {
+          "start": 538,
+          "end": 603,
+          "quote": "Your prescriber wants to schedule a follow-up A1C in eight weeks."
+        }
+      }
+    ],
+    "plan": [
+      {
+        "text": "Please bring your home BP cuff readings to the next appointment.",
+        "kind": "recommendation",
+        "source_span": {
+          "start": 645,
+          "end": 709,
+          "quote": "Please bring your home BP cuff readings to the next appointment."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "phrases": {
+    "subjective": [
+      "I take it most days but I forget on the weekends.",
+      "I've had a dry cough that won't go away.",
+      "my watch said my pulse was 102 last night"
+    ],
+    "objective": [
+      "atorvastatin",
+      "40 mg at bedtime",
+      "The lab result we have on file shows your A1C at 7"
+    ],
+    "assessment": [
+      "I see you haven't done your annual diabetic eye exam yet this year."
+    ],
+    "plan": [
+      "I'll send a note to your prescriber about reducing the dose."
+    ]
+  },
+  "note": {
+    "subjective": [
+      {
+        "text": "patient reports i take it most days but i forget on the weekends",
+        "kind": "adherence",
+        "source_span": {
+          "start": 229,
+          "end": 278,
+          "quote": "I take it most days but I forget on the weekends."
+        }
+      },
+      {
+        "text": "patient reports i've had a dry cough that won't go away",
+        "kind": "side_effect",
+        "source_span": {
+          "start": 291,
+          "end": 331,
+          "quote": "I've had a dry cough that won't go away."
+        }
+      },
+      {
+        "text": "patient self-reports heart rate my watch said my pulse was 102 last night",
+        "kind": "symptom",
+        "source_span": {
+          "start": 350,
+          "end": 391,
+          "quote": "my watch said my pulse was 102 last night"
+        }
+      }
+    ],
+    "objective": [
+      {
+        "text": "prescribed atorvastatin 40 mg at bedtime",
+        "kind": "medication",
+        "source_span": {
+          "start": 165,
+          "end": 215,
+          "quote": "atorvastatin -- you're prescribed 40 mg at bedtime"
+        }
+      },
+      {
+        "text": "The lab result we have on file shows your A1C at 7",
+        "kind": "lab_value",
+        "source_span": {
+          "start": 436,
+          "end": 505,
+          "quote": "The lab result we have on file shows your A1C at 7.8 from last month."
+        }
+      }
+    ],
+    "assessment": [
+      {
+        "text": "care gap: i see you haven't done your annual diabetic eye exam yet this year.",
+        "kind": "risk",
+        "source_span": {
+          "start": 524,
+          "end": 591,
+          "quote": "I see you haven't done your annual diabetic eye exam yet this year."
+        }
+      }
+    ],
+    "plan": [
+      {
+        "text": "I'll send a note to your prescriber about reducing the dose.",
+        "kind": "recommendation",
+        "source_span": {
+          "start": 632,
+          "end": 692,
+          "quote": "I'll send a note to your prescriber about reducing the dose."
+        }
+      }
+    ]
+  }
+}

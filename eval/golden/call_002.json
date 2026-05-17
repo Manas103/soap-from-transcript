@@ -1,0 +1,93 @@
+{
+  "phrases": {
+    "subjective": [
+      "I cut the pill in half so it would last longer.",
+      "I notice some swelling in my ankles by evening.",
+      "my home reading was 152 over 94 this morning"
+    ],
+    "objective": [
+      "insulin glargine",
+      "20 units at bedtime",
+      "Our last in-clinic reading on you was 138 over 86, measured two weeks ago"
+    ],
+    "assessment": [
+      "I see you haven't done your annual diabetic eye exam yet this year."
+    ],
+    "plan": [
+      "Please bring your home BP cuff readings to the next appointment."
+    ]
+  },
+  "note": {
+    "subjective": [
+      {
+        "text": "patient reports i cut the pill in half so it would last longer",
+        "kind": "adherence",
+        "source_span": {
+          "start": 230,
+          "end": 277,
+          "quote": "I cut the pill in half so it would last longer."
+        }
+      },
+      {
+        "text": "patient reports i notice some swelling in my ankles by evening",
+        "kind": "side_effect",
+        "source_span": {
+          "start": 290,
+          "end": 337,
+          "quote": "I notice some swelling in my ankles by evening."
+        }
+      },
+      {
+        "text": "patient self-reports blood pressure my home reading was 152 over 94 this morning",
+        "kind": "symptom",
+        "source_span": {
+          "start": 356,
+          "end": 400,
+          "quote": "my home reading was 152 over 94 this morning"
+        }
+      }
+    ],
+    "objective": [
+      {
+        "text": "prescribed insulin glargine 20 units at bedtime",
+        "kind": "medication",
+        "source_span": {
+          "start": 159,
+          "end": 216,
+          "quote": "insulin glargine -- you're prescribed 20 units at bedtime"
+        }
+      },
+      {
+        "text": "Our last in-clinic reading on you was 138 over 86, measured two weeks ago",
+        "kind": "lab_value",
+        "source_span": {
+          "start": 443,
+          "end": 517,
+          "quote": "Our last in-clinic reading on you was 138 over 86, measured two weeks ago."
+        }
+      }
+    ],
+    "assessment": [
+      {
+        "text": "care gap: i see you haven't done your annual diabetic eye exam yet this year.",
+        "kind": "risk",
+        "source_span": {
+          "start": 534,
+          "end": 601,
+          "quote": "I see you haven't done your annual diabetic eye exam yet this year."
+        }
+      }
+    ],
+    "plan": [
+      {
+        "text": "Please bring your home BP cuff readings to the next appointment.",
+        "kind": "recommendation",
+        "source_span": {
+          "start": 640,
+          "end": 704,
+          "quote": "Please bring your home BP cuff readings to the next appointment."
+        }
+      }
+    ]
+  }
+}

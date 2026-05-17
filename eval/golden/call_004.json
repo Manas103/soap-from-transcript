@@ -1,0 +1,93 @@
+{
+  "phrases": {
+    "subjective": [
+      "I cut the pill in half so it would last longer.",
+      "I've been getting some dizziness in the mornings.",
+      "my home reading was 152 over 94 this morning"
+    ],
+    "objective": [
+      "lisinopril",
+      "10 mg once daily",
+      "Your most recent recorded LDL was 142, that's from the lab in March"
+    ],
+    "assessment": [
+      "Your prescriber wants to schedule a follow-up A1C in eight weeks."
+    ],
+    "plan": [
+      "I'll fax a prior-auth request to your insurance today."
+    ]
+  },
+  "note": {
+    "subjective": [
+      {
+        "text": "patient reports i cut the pill in half so it would last longer",
+        "kind": "adherence",
+        "source_span": {
+          "start": 224,
+          "end": 271,
+          "quote": "I cut the pill in half so it would last longer."
+        }
+      },
+      {
+        "text": "patient reports i've been getting some dizziness in the mornings",
+        "kind": "side_effect",
+        "source_span": {
+          "start": 282,
+          "end": 331,
+          "quote": "I've been getting some dizziness in the mornings."
+        }
+      },
+      {
+        "text": "patient self-reports blood pressure my home reading was 152 over 94 this morning",
+        "kind": "symptom",
+        "source_span": {
+          "start": 348,
+          "end": 392,
+          "quote": "my home reading was 152 over 94 this morning"
+        }
+      }
+    ],
+    "objective": [
+      {
+        "text": "prescribed lisinopril 10 mg once daily",
+        "kind": "medication",
+        "source_span": {
+          "start": 164,
+          "end": 212,
+          "quote": "lisinopril -- you're prescribed 10 mg once daily"
+        }
+      },
+      {
+        "text": "Your most recent recorded LDL was 142, that's from the lab in March",
+        "kind": "lab_value",
+        "source_span": {
+          "start": 438,
+          "end": 506,
+          "quote": "Your most recent recorded LDL was 142, that's from the lab in March."
+        }
+      }
+    ],
+    "assessment": [
+      {
+        "text": "care gap: your prescriber wants to schedule a follow-up a1c in eight weeks.",
+        "kind": "risk",
+        "source_span": {
+          "start": 526,
+          "end": 591,
+          "quote": "Your prescriber wants to schedule a follow-up A1C in eight weeks."
+        }
+      }
+    ],
+    "plan": [
+      {
+        "text": "I'll fax a prior-auth request to your insurance today.",
+        "kind": "recommendation",
+        "source_span": {
+          "start": 633,
+          "end": 687,
+          "quote": "I'll fax a prior-auth request to your insurance today."
+        }
+      }
+    ]
+  }
+}

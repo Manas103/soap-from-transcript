@@ -1,0 +1,10 @@
+Pharmacist Reyes: Hi Mr. Alvarez, this is Pharmacist Reyes calling from the care team.
+Mr. Alvarez: Thanks for calling.
+Pharmacist Reyes: I wanted to check in on your insulin glargine -- you're prescribed 20 units at bedtime.
+Mr. Alvarez: I haven't picked up my refill yet.
+Mr. Alvarez: I've had a dry cough that won't go away.
+Mr. Alvarez: Also, my watch said my pulse was 102 last night.
+Pharmacist Reyes: Thanks for sharing that. Our last in-clinic reading on you was 138 over 86, measured two weeks ago.
+Pharmacist Reyes: Your prescriber wants to schedule a follow-up A1C in eight weeks.
+Pharmacist Reyes: Here's what we'll do: I'll fax a prior-auth request to your insurance today.
+Mr. Alvarez: Okay, that works for me.

@@ -1,0 +1,10 @@
+Pharmacist Reyes: Hi Mr. Ewing, this is Pharmacist Reyes calling from the care team.
+Mr. Ewing: Thanks for calling.
+Pharmacist Reyes: I wanted to check in on your atorvastatin -- you're prescribed 40 mg at bedtime.
+Mr. Ewing: I cut the pill in half so it would last longer.
+Mr. Ewing: I've been getting some dizziness in the mornings.
+Mr. Ewing: Also, my watch said my pulse was 102 last night.
+Pharmacist Reyes: Thanks for sharing that. Your most recent recorded LDL was 142, that's from the lab in March.
+Pharmacist Reyes: Your prescriber wants to schedule a follow-up A1C in eight weeks.
+Pharmacist Reyes: Here's what we'll do: I'll send a note to your prescriber about reducing the dose.
+Mr. Ewing: Okay, that works for me.

@@ -1,0 +1,103 @@
+{
+  "phrases": {
+    "subjective": [
+      "I cut the pill in half so it would last longer.",
+      "I've had a dry cough that won't go away.",
+      "I'm up about 6 pounds since last month"
+    ],
+    "objective": [
+      "amlodipine",
+      "5 mg once daily",
+      "Your most recent recorded LDL was 142, that's from the lab in March"
+    ],
+    "assessment": [
+      "We should get you in for a kidney function panel before the next refill."
+    ],
+    "plan": [
+      "I'm going to set you up for a follow-up call in two weeks.",
+      "If the chest tightness comes back, call 911 -- don't wait."
+    ]
+  },
+  "note": {
+    "subjective": [
+      {
+        "text": "patient reports i cut the pill in half so it would last longer",
+        "kind": "adherence",
+        "source_span": {
+          "start": 226,
+          "end": 273,
+          "quote": "I cut the pill in half so it would last longer."
+        }
+      },
+      {
+        "text": "patient reports i've had a dry cough that won't go away",
+        "kind": "side_effect",
+        "source_span": {
+          "start": 285,
+          "end": 325,
+          "quote": "I've had a dry cough that won't go away."
+        }
+      },
+      {
+        "text": "patient self-reports weight I'm up about 6 pounds since last month",
+        "kind": "symptom",
+        "source_span": {
+          "start": 343,
+          "end": 381,
+          "quote": "I'm up about 6 pounds since last month"
+        }
+      }
+    ],
+    "objective": [
+      {
+        "text": "prescribed amlodipine 5 mg once daily",
+        "kind": "medication",
+        "source_span": {
+          "start": 166,
+          "end": 213,
+          "quote": "amlodipine -- you're prescribed 5 mg once daily"
+        }
+      },
+      {
+        "text": "Your most recent recorded LDL was 142, that's from the lab in March",
+        "kind": "lab_value",
+        "source_span": {
+          "start": 427,
+          "end": 495,
+          "quote": "Your most recent recorded LDL was 142, that's from the lab in March."
+        }
+      }
+    ],
+    "assessment": [
+      {
+        "text": "care gap: we should get you in for a kidney function panel before the next refill.",
+        "kind": "risk",
+        "source_span": {
+          "start": 515,
+          "end": 587,
+          "quote": "We should get you in for a kidney function panel before the next refill."
+        }
+      }
+    ],
+    "plan": [
+      {
+        "text": "I'm going to set you up for a follow-up call in two weeks.",
+        "kind": "recommendation",
+        "source_span": {
+          "start": 629,
+          "end": 687,
+          "quote": "I'm going to set you up for a follow-up call in two weeks."
+        }
+      },
+      {
+        "text": "escalation guidance: If the chest tightness comes back, call 911 -- don't wait.",
+        "kind": "escalation",
+        "source_span": {
+          "start": 725,
+          "end": 783,
+          "quote": "If the chest tightness comes back, call 911 -- don't wait."
+        }
+      }
+    ]
+  }
+}

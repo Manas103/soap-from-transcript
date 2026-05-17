@@ -1,0 +1,93 @@
+{
+  "phrases": {
+    "subjective": [
+      "I cut the pill in half so it would last longer.",
+      "I've been getting some dizziness in the mornings.",
+      "my watch said my pulse was 102 last night"
+    ],
+    "objective": [
+      "atorvastatin",
+      "40 mg at bedtime",
+      "Your most recent recorded LDL was 142, that's from the lab in March"
+    ],
+    "assessment": [
+      "Your prescriber wants to schedule a follow-up A1C in eight weeks."
+    ],
+    "plan": [
+      "I'll send a note to your prescriber about reducing the dose."
+    ]
+  },
+  "note": {
+    "subjective": [
+      {
+        "text": "patient reports i cut the pill in half so it would last longer",
+        "kind": "adherence",
+        "source_span": {
+          "start": 226,
+          "end": 273,
+          "quote": "I cut the pill in half so it would last longer."
+        }
+      },
+      {
+        "text": "patient reports i've been getting some dizziness in the mornings",
+        "kind": "side_effect",
+        "source_span": {
+          "start": 285,
+          "end": 334,
+          "quote": "I've been getting some dizziness in the mornings."
+        }
+      },
+      {
+        "text": "patient self-reports heart rate my watch said my pulse was 102 last night",
+        "kind": "symptom",
+        "source_span": {
+          "start": 352,
+          "end": 393,
+          "quote": "my watch said my pulse was 102 last night"
+        }
+      }
+    ],
+    "objective": [
+      {
+        "text": "prescribed atorvastatin 40 mg at bedtime",
+        "kind": "medication",
+        "source_span": {
+          "start": 163,
+          "end": 213,
+          "quote": "atorvastatin -- you're prescribed 40 mg at bedtime"
+        }
+      },
+      {
+        "text": "Your most recent recorded LDL was 142, that's from the lab in March",
+        "kind": "lab_value",
+        "source_span": {
+          "start": 438,
+          "end": 506,
+          "quote": "Your most recent recorded LDL was 142, that's from the lab in March."
+        }
+      }
+    ],
+    "assessment": [
+      {
+        "text": "care gap: your prescriber wants to schedule a follow-up a1c in eight weeks.",
+        "kind": "risk",
+        "source_span": {
+          "start": 525,
+          "end": 590,
+          "quote": "Your prescriber wants to schedule a follow-up A1C in eight weeks."
+        }
+      }
+    ],
+    "plan": [
+      {
+        "text": "I'll send a note to your prescriber about reducing the dose.",
+        "kind": "recommendation",
+        "source_span": {
+          "start": 631,
+          "end": 691,
+          "quote": "I'll send a note to your prescriber about reducing the dose."
+        }
+      }
+    ]
+  }
+}

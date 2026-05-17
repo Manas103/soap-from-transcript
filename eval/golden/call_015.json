@@ -1,0 +1,103 @@
+{
+  "phrases": {
+    "subjective": [
+      "I missed my dose twice last week.",
+      "It gives me an upset stomach if I take it without food.",
+      "my home reading was 152 over 94 this morning"
+    ],
+    "objective": [
+      "apixaban",
+      "5 mg twice daily",
+      "Our last in-clinic reading on you was 138 over 86, measured two weeks ago"
+    ],
+    "assessment": [
+      "Based on your history I'd like to recommend the pneumococcal vaccine."
+    ],
+    "plan": [
+      "Let's switch you to taking it with breakfast instead of on an empty stomach.",
+      "If the chest tightness comes back, call 911 -- don't wait."
+    ]
+  },
+  "note": {
+    "subjective": [
+      {
+        "text": "patient reports i missed my dose twice last week",
+        "kind": "adherence",
+        "source_span": {
+          "start": 228,
+          "end": 261,
+          "quote": "I missed my dose twice last week."
+        }
+      },
+      {
+        "text": "patient reports it gives me an upset stomach if i take it without food",
+        "kind": "side_effect",
+        "source_span": {
+          "start": 275,
+          "end": 330,
+          "quote": "It gives me an upset stomach if I take it without food."
+        }
+      },
+      {
+        "text": "patient self-reports blood pressure my home reading was 152 over 94 this morning",
+        "kind": "symptom",
+        "source_span": {
+          "start": 350,
+          "end": 394,
+          "quote": "my home reading was 152 over 94 this morning"
+        }
+      }
+    ],
+    "objective": [
+      {
+        "text": "prescribed apixaban 5 mg twice daily",
+        "kind": "medication",
+        "source_span": {
+          "start": 167,
+          "end": 213,
+          "quote": "apixaban -- you're prescribed 5 mg twice daily"
+        }
+      },
+      {
+        "text": "Our last in-clinic reading on you was 138 over 86, measured two weeks ago",
+        "kind": "lab_value",
+        "source_span": {
+          "start": 439,
+          "end": 513,
+          "quote": "Our last in-clinic reading on you was 138 over 86, measured two weeks ago."
+        }
+      }
+    ],
+    "assessment": [
+      {
+        "text": "care gap: based on your history i'd like to recommend the pneumococcal vaccine.",
+        "kind": "risk",
+        "source_span": {
+          "start": 532,
+          "end": 601,
+          "quote": "Based on your history I'd like to recommend the pneumococcal vaccine."
+        }
+      }
+    ],
+    "plan": [
+      {
+        "text": "Let's switch you to taking it with breakfast instead of on an empty stomach.",
+        "kind": "recommendation",
+        "source_span": {
+          "start": 642,
+          "end": 718,
+          "quote": "Let's switch you to taking it with breakfast instead of on an empty stomach."
+        }
+      },
+      {
+        "text": "escalation guidance: If the chest tightness comes back, call 911 -- don't wait.",
+        "kind": "escalation",
+        "source_span": {
+          "start": 755,
+          "end": 813,
+          "quote": "If the chest tightness comes back, call 911 -- don't wait."
+        }
+      }
+    ]
+  }
+}

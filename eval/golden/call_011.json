@@ -1,0 +1,93 @@
+{
+  "phrases": {
+    "subjective": [
+      "I missed my dose twice last week.",
+      "It gives me an upset stomach if I take it without food.",
+      "I'm up about 6 pounds since last month"
+    ],
+    "objective": [
+      "sertraline",
+      "50 mg once daily",
+      "The lab result we have on file shows your A1C at 7"
+    ],
+    "assessment": [
+      "We should get you in for a kidney function panel before the next refill."
+    ],
+    "plan": [
+      "Let's switch you to taking it with breakfast instead of on an empty stomach."
+    ]
+  },
+  "note": {
+    "subjective": [
+      {
+        "text": "patient reports i missed my dose twice last week",
+        "kind": "adherence",
+        "source_span": {
+          "start": 224,
+          "end": 257,
+          "quote": "I missed my dose twice last week."
+        }
+      },
+      {
+        "text": "patient reports it gives me an upset stomach if i take it without food",
+        "kind": "side_effect",
+        "source_span": {
+          "start": 269,
+          "end": 324,
+          "quote": "It gives me an upset stomach if I take it without food."
+        }
+      },
+      {
+        "text": "patient self-reports weight I'm up about 6 pounds since last month",
+        "kind": "symptom",
+        "source_span": {
+          "start": 342,
+          "end": 380,
+          "quote": "I'm up about 6 pounds since last month"
+        }
+      }
+    ],
+    "objective": [
+      {
+        "text": "prescribed sertraline 50 mg once daily",
+        "kind": "medication",
+        "source_span": {
+          "start": 163,
+          "end": 211,
+          "quote": "sertraline -- you're prescribed 50 mg once daily"
+        }
+      },
+      {
+        "text": "The lab result we have on file shows your A1C at 7",
+        "kind": "lab_value",
+        "source_span": {
+          "start": 425,
+          "end": 494,
+          "quote": "The lab result we have on file shows your A1C at 7.8 from last month."
+        }
+      }
+    ],
+    "assessment": [
+      {
+        "text": "care gap: we should get you in for a kidney function panel before the next refill.",
+        "kind": "risk",
+        "source_span": {
+          "start": 513,
+          "end": 585,
+          "quote": "We should get you in for a kidney function panel before the next refill."
+        }
+      }
+    ],
+    "plan": [
+      {
+        "text": "Let's switch you to taking it with breakfast instead of on an empty stomach.",
+        "kind": "recommendation",
+        "source_span": {
+          "start": 626,
+          "end": 702,
+          "quote": "Let's switch you to taking it with breakfast instead of on an empty stomach."
+        }
+      }
+    ]
+  }
+}

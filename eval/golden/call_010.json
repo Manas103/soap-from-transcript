@@ -1,0 +1,93 @@
+{
+  "phrases": {
+    "subjective": [
+      "I missed my dose twice last week.",
+      "I notice some swelling in my ankles by evening.",
+      "my home reading was 152 over 94 this morning"
+    ],
+    "objective": [
+      "insulin glargine",
+      "20 units at bedtime",
+      "Our last in-clinic reading on you was 138 over 86, measured two weeks ago"
+    ],
+    "assessment": [
+      "We should get you in for a kidney function panel before the next refill."
+    ],
+    "plan": [
+      "Let's switch you to taking it with breakfast instead of on an empty stomach."
+    ]
+  },
+  "note": {
+    "subjective": [
+      {
+        "text": "patient reports i missed my dose twice last week",
+        "kind": "adherence",
+        "source_span": {
+          "start": 242,
+          "end": 275,
+          "quote": "I missed my dose twice last week."
+        }
+      },
+      {
+        "text": "patient reports i notice some swelling in my ankles by evening",
+        "kind": "side_effect",
+        "source_span": {
+          "start": 290,
+          "end": 337,
+          "quote": "I notice some swelling in my ankles by evening."
+        }
+      },
+      {
+        "text": "patient self-reports blood pressure my home reading was 152 over 94 this morning",
+        "kind": "symptom",
+        "source_span": {
+          "start": 358,
+          "end": 402,
+          "quote": "my home reading was 152 over 94 this morning"
+        }
+      }
+    ],
+    "objective": [
+      {
+        "text": "prescribed insulin glargine 20 units at bedtime",
+        "kind": "medication",
+        "source_span": {
+          "start": 169,
+          "end": 226,
+          "quote": "insulin glargine -- you're prescribed 20 units at bedtime"
+        }
+      },
+      {
+        "text": "Our last in-clinic reading on you was 138 over 86, measured two weeks ago",
+        "kind": "lab_value",
+        "source_span": {
+          "start": 447,
+          "end": 521,
+          "quote": "Our last in-clinic reading on you was 138 over 86, measured two weeks ago."
+        }
+      }
+    ],
+    "assessment": [
+      {
+        "text": "care gap: we should get you in for a kidney function panel before the next refill.",
+        "kind": "risk",
+        "source_span": {
+          "start": 540,
+          "end": 612,
+          "quote": "We should get you in for a kidney function panel before the next refill."
+        }
+      }
+    ],
+    "plan": [
+      {
+        "text": "Let's switch you to taking it with breakfast instead of on an empty stomach.",
+        "kind": "recommendation",
+        "source_span": {
+          "start": 653,
+          "end": 729,
+          "quote": "Let's switch you to taking it with breakfast instead of on an empty stomach."
+        }
+      }
+    ]
+  }
+}

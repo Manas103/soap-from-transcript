@@ -1,0 +1,103 @@
+{
+  "phrases": {
+    "subjective": [
+      "I cut the pill in half so it would last longer.",
+      "I've had a dry cough that won't go away.",
+      "my fasting sugar was 178 yesterday"
+    ],
+    "objective": [
+      "amlodipine",
+      "5 mg once daily",
+      "Your most recent recorded LDL was 142, that's from the lab in March"
+    ],
+    "assessment": [
+      "I see you haven't done your annual diabetic eye exam yet this year."
+    ],
+    "plan": [
+      "Please bring your home BP cuff readings to the next appointment.",
+      "If the chest tightness comes back, call 911 -- don't wait."
+    ]
+  },
+  "note": {
+    "subjective": [
+      {
+        "text": "patient reports i cut the pill in half so it would last longer",
+        "kind": "adherence",
+        "source_span": {
+          "start": 211,
+          "end": 258,
+          "quote": "I cut the pill in half so it would last longer."
+        }
+      },
+      {
+        "text": "patient reports i've had a dry cough that won't go away",
+        "kind": "side_effect",
+        "source_span": {
+          "start": 268,
+          "end": 308,
+          "quote": "I've had a dry cough that won't go away."
+        }
+      },
+      {
+        "text": "patient self-reports blood sugar my fasting sugar was 178 yesterday",
+        "kind": "symptom",
+        "source_span": {
+          "start": 324,
+          "end": 358,
+          "quote": "my fasting sugar was 178 yesterday"
+        }
+      }
+    ],
+    "objective": [
+      {
+        "text": "prescribed amlodipine 5 mg once daily",
+        "kind": "medication",
+        "source_span": {
+          "start": 153,
+          "end": 200,
+          "quote": "amlodipine -- you're prescribed 5 mg once daily"
+        }
+      },
+      {
+        "text": "Your most recent recorded LDL was 142, that's from the lab in March",
+        "kind": "lab_value",
+        "source_span": {
+          "start": 401,
+          "end": 469,
+          "quote": "Your most recent recorded LDL was 142, that's from the lab in March."
+        }
+      }
+    ],
+    "assessment": [
+      {
+        "text": "care gap: i see you haven't done your annual diabetic eye exam yet this year.",
+        "kind": "risk",
+        "source_span": {
+          "start": 486,
+          "end": 553,
+          "quote": "I see you haven't done your annual diabetic eye exam yet this year."
+        }
+      }
+    ],
+    "plan": [
+      {
+        "text": "Please bring your home BP cuff readings to the next appointment.",
+        "kind": "recommendation",
+        "source_span": {
+          "start": 592,
+          "end": 656,
+          "quote": "Please bring your home BP cuff readings to the next appointment."
+        }
+      },
+      {
+        "text": "escalation guidance: If the chest tightness comes back, call 911 -- don't wait.",
+        "kind": "escalation",
+        "source_span": {
+          "start": 691,
+          "end": 749,
+          "quote": "If the chest tightness comes back, call 911 -- don't wait."
+        }
+      }
+    ]
+  }
+}

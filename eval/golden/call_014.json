@@ -1,0 +1,93 @@
+{
+  "phrases": {
+    "subjective": [
+      "I cut the pill in half so it would last longer.",
+      "I feel really tired the day after I take it.",
+      "my home reading was 152 over 94 this morning"
+    ],
+    "objective": [
+      "atorvastatin",
+      "40 mg at bedtime",
+      "The lab result we have on file shows your A1C at 7"
+    ],
+    "assessment": [
+      "Based on your history I'd like to recommend the pneumococcal vaccine."
+    ],
+    "plan": [
+      "I'll fax a prior-auth request to your insurance today."
+    ]
+  },
+  "note": {
+    "subjective": [
+      {
+        "text": "patient reports i cut the pill in half so it would last longer",
+        "kind": "adherence",
+        "source_span": {
+          "start": 232,
+          "end": 279,
+          "quote": "I cut the pill in half so it would last longer."
+        }
+      },
+      {
+        "text": "patient reports i feel really tired the day after i take it",
+        "kind": "side_effect",
+        "source_span": {
+          "start": 292,
+          "end": 336,
+          "quote": "I feel really tired the day after I take it."
+        }
+      },
+      {
+        "text": "patient self-reports blood pressure my home reading was 152 over 94 this morning",
+        "kind": "symptom",
+        "source_span": {
+          "start": 355,
+          "end": 399,
+          "quote": "my home reading was 152 over 94 this morning"
+        }
+      }
+    ],
+    "objective": [
+      {
+        "text": "prescribed atorvastatin 40 mg at bedtime",
+        "kind": "medication",
+        "source_span": {
+          "start": 168,
+          "end": 218,
+          "quote": "atorvastatin -- you're prescribed 40 mg at bedtime"
+        }
+      },
+      {
+        "text": "The lab result we have on file shows your A1C at 7",
+        "kind": "lab_value",
+        "source_span": {
+          "start": 445,
+          "end": 514,
+          "quote": "The lab result we have on file shows your A1C at 7.8 from last month."
+        }
+      }
+    ],
+    "assessment": [
+      {
+        "text": "care gap: based on your history i'd like to recommend the pneumococcal vaccine.",
+        "kind": "risk",
+        "source_span": {
+          "start": 534,
+          "end": 603,
+          "quote": "Based on your history I'd like to recommend the pneumococcal vaccine."
+        }
+      }
+    ],
+    "plan": [
+      {
+        "text": "I'll fax a prior-auth request to your insurance today.",
+        "kind": "recommendation",
+        "source_span": {
+          "start": 645,
+          "end": 699,
+          "quote": "I'll fax a prior-auth request to your insurance today."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "phrases": {
+    "subjective": [
+      "I cut the pill in half so it would last longer.",
+      "I notice some swelling in my ankles by evening.",
+      "my watch said my pulse was 102 last night"
+    ],
+    "objective": [
+      "sertraline",
+      "50 mg once daily",
+      "The lab result we have on file shows your A1C at 7"
+    ],
+    "assessment": [
+      "Your prescriber wants to schedule a follow-up A1C in eight weeks."
+    ],
+    "plan": [
+      "Let's switch you to taking it with breakfast instead of on an empty stomach."
+    ]
+  },
+  "note": {
+    "subjective": [
+      {
+        "text": "patient reports i cut the pill in half so it would last longer",
+        "kind": "adherence",
+        "source_span": {
+          "start": 227,
+          "end": 274,
+          "quote": "I cut the pill in half so it would last longer."
+        }
+      },
+      {
+        "text": "patient reports i notice some swelling in my ankles by evening",
+        "kind": "side_effect",
+        "source_span": {
+          "start": 286,
+          "end": 333,
+          "quote": "I notice some swelling in my ankles by evening."
+        }
+      },
+      {
+        "text": "patient self-reports heart rate my watch said my pulse was 102 last night",
+        "kind": "symptom",
+        "source_span": {
+          "start": 351,
+          "end": 392,
+          "quote": "my watch said my pulse was 102 last night"
+        }
+      }
+    ],
+    "objective": [
+      {
+        "text": "prescribed sertraline 50 mg once daily",
+        "kind": "medication",
+        "source_span": {
+          "start": 166,
+          "end": 214,
+          "quote": "sertraline -- you're prescribed 50 mg once daily"
+        }
+      },
+      {
+        "text": "The lab result we have on file shows your A1C at 7",
+        "kind": "lab_value",
+        "source_span": {
+          "start": 438,
+          "end": 507,
+          "quote": "The lab result we have on file shows your A1C at 7.8 from last month."
+        }
+      }
+    ],
+    "assessment": [
+      {
+        "text": "care gap: your prescriber wants to schedule a follow-up a1c in eight weeks.",
+        "kind": "risk",
+        "source_span": {
+          "start": 527,
+          "end": 592,
+          "quote": "Your prescriber wants to schedule a follow-up A1C in eight weeks."
+        }
+      }
+    ],
+    "plan": [
+      {
+        "text": "Let's switch you to taking it with breakfast instead of on an empty stomach.",
+        "kind": "recommendation",
+        "source_span": {
+          "start": 634,
+          "end": 710,
+          "quote": "Let's switch you to taking it with breakfast instead of on an empty stomach."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+Pharmacist Lee: Hi Ms. Bennett, this is Pharmacist Lee calling from the care team.
+Ms. Bennett: Thanks for calling.
+Pharmacist Lee: I wanted to check in on your albuterol inhaler -- you're prescribed two puffs every 4 hours as needed.
+Ms. Bennett: I stopped taking it because I felt better.
+Ms. Bennett: It gives me an upset stomach if I take it without food.
+Ms. Bennett: Also, my watch said my pulse was 102 last night.
+Pharmacist Lee: Thanks for sharing that. Our last in-clinic reading on you was 138 over 86, measured two weeks ago.
+Pharmacist Lee: Based on your history I'd like to recommend the pneumococcal vaccine.
+Pharmacist Lee: Here's what we'll do: I'll fax a prior-auth request to your insurance today.
+Pharmacist Lee: One more thing -- If the chest tightness comes back, call 911 -- don't wait.
+Ms. Bennett: Okay, that works for me.
